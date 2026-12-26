@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout source
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Install pinned formatter
         run: |
           python3 -m venv /tmp/tmc-style
@@ -35,13 +35,18 @@ jobs:
 
     steps:
       - name: Checkout source
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Verify bundled build tools
         run: |
           for tool in cmake make pkg-config zip; do
             command -v "$tool"
           done
+
+      - name: Check source boundaries before packaging
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          python3 tools/scripts/check-repository.py
 
       - name: Build universal CIA and 3DSX
         run: ./platform/3ds/build.sh
@@ -50,8 +55,6 @@ jobs:
         run: |
           VERSION="$(tr -d '\r\n' < platform/3ds/version.txt)"
           test ! -f baserom.gba
-          ! git ls-files | grep -Ei '(^|/)([^/]*\.gba|[^/]*\.sav|[^/]*\.ppu1|tmc3ds\.log|bugreport_.*)(/|$)'
-          ! git ls-files | grep -E '(^|/)(AGENTS\.md|PROTOCOL\.md|WORKFLOW\.md|GITHUB_RELEASE_WORKFLOW\.md)$'
           test -f "build-3ds/game/tmc-3ds-v${VERSION}.3dsx"
           if [ -f "build-3ds/game/tmc-3ds-v${VERSION}.cia" ]; then
             echo "CIA package was built."
@@ -60,7 +63,7 @@ jobs:
           fi
 
       - name: Upload packages
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: tmc-3ds-packages
           if-no-files-found: error

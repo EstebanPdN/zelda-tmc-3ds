@@ -25,6 +25,8 @@ def main():
         path = Path(name)
         if path.name in {'AGENTS.md', 'PROTOCOL.md', 'WORKFLOW.md', 'WORKFLOW.txt', 'GITHUB_RELEASE_WORKFLOW.md'}:
             errors.append(f'Private operating instructions must remain outside the source tree: {name}')
+        if any(part.lower() == 'tmc3ds.log' or part.lower().startswith('bugreport_') for part in path.parts):
+            errors.append(f'Local diagnostic data is not part of the maintained source tree: {name}')
         pinned = layout.get('reference_fixtures', {}).get(name)
         reference_fixture = pinned is not None and hashlib.sha256((ROOT / name).read_bytes()).hexdigest() == pinned
         if path.suffix.lower() in {'.gba', '.z64', '.n64', '.v64', '.sav', '.ppu1', '.dmp'} and not reference_fixture:

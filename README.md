@@ -187,28 +187,18 @@ Wi-Fi is required; connection failures leave the current installation available.
 
 ## Releases
 
-Every GitHub release includes:
+[Latest release](https://github.com/EstebanPdN/zelda-tmc-3ds/releases/latest) · [All releases](https://github.com/EstebanPdN/zelda-tmc-3ds/releases)
 
-* Installable CIA
-* Homebrew Launcher 3DSX
-* FBI QR code
-* Source code archive
-
-Latest release:
-
-https://github.com/EstebanPdN/zelda-tmc-3ds/releases/latest
+The v2.2 release includes the CIA, 3DSX, FBI QR code and checksums.
 
 ## Documentation
 
-- [Repository map and maintenance conventions](docs/REPOSITORY.md)
-
-
-- [Architecture and repository map](docs/ARCHITECTURE.md)
-- [Build, formatting and verification](docs/DEVELOPMENT.md)
-- [Regression test ownership](tools/tests/README.md)
-
 | Guide | Purpose |
 | --- | --- |
+| [Repository map](docs/REPOSITORY.md) | Source layout and maintenance conventions. |
+| [Architecture](docs/ARCHITECTURE.md) | Engine and platform boundaries. |
+| [Development](docs/DEVELOPMENT.md) | Build, formatting and verification. |
+| [Tests](tools/tests/README.md) | Regression test ownership. |
 | [3DS guide](platform/3ds/README.md) | Platform controls, setup and diagnostics. |
 | [Documentation index](docs/README.md) | Engine, regional and development documentation. |
 | [European gameplay backports](docs/eu-backport.md) | Native regional changes and compatibility. |
