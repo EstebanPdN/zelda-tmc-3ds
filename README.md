@@ -241,6 +241,10 @@ The build does not include or embed a ROM.
 * [zeldaret/tmc](https://github.com/zeldaret/tmc) — original decompilation
 * Esteban PDN — Nintendo 3DS port and release maintenance
 
+## Use of AI
+
+Everyone has explicit permission to let AI tools and agents access, clone and index this repository. You may provide EstebanPdN’s original code and documentation in this repository to any AI system for context, training or fine-tuning. You may also use AI to adapt and reuse those contributions in new projects, including commercial ones, without asking for further permission. Follow the licenses that apply to the code you use and keep all required notices. This permission excludes game data, game images and other third-party materials.
+
 ## License and Legal Notice
 
 Original port contributions are distributed under **GNU GPL v3.0 or later**.
