@@ -1,6 +1,18 @@
 <h1 align="center">The Minish Cap 3DS</h1>
 
 <p align="center">
+  <a href="https://github.com/EstebanPdN/zelda-tmc-3ds/releases"><img src="https://img.shields.io/github/v/release/EstebanPdN/zelda-tmc-3ds?include_prereleases&amp;sort=date&amp;display_name=tag&amp;label=release&amp;color=207451" alt="Newest release including prereleases" height="22"></a>
+  <a href="#download-and-installation"><img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Festebanpdn.github.io%2Fforge-store.html&amp;query=%28%2F%2F%2A%5B%40data-store-repo%3D%27EstebanPdN%2Fzelda-tmc-3ds%27%5D%2F%2F%2A%5B%40class%3D%27store-chip+is-console%27%5D%29%5B1%5D&amp;label=platform&amp;color=466982" alt="3DS compatibility in the Forge catalog" height="22"></a>
+  <a href="https://github.com/EstebanPdN/zelda-tmc-3ds/releases"><img src="https://img.shields.io/github/downloads/EstebanPdN/zelda-tmc-3ds/total?label=downloads&amp;color=29698A" alt="Downloads of all GitHub release assets, including checksums and QR codes" height="22"></a>
+  <a href="https://github.com/EstebanPdN/zelda-tmc-3ds/actions/workflows/build-3ds.yml"><img src="https://img.shields.io/github/actions/workflow/status/EstebanPdN/zelda-tmc-3ds/build-3ds.yml?branch=main&amp;label=build" alt="Status of build" height="22"></a>
+  <a href="https://github.com/EstebanPdN/zelda-tmc-3ds"><img src="https://img.shields.io/github/stars/EstebanPdN/zelda-tmc-3ds?style=flat&amp;color=a56c19&amp;label=stars" alt="GitHub stars" height="22"></a>
+</p>
+
+<p align="center">
+  <img width="1200" alt="The Minish Cap 3DS" src="docs/images/showcase-rounded.webp" />
+</p>
+
+<p align="center">
   <strong>A small hero. A two-screen adventure.</strong><br>
   The Minish Cap, adapted for Nintendo 3DS.
 </p>
@@ -14,22 +26,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/EstebanPdN/zelda-tmc-3ds/releases/tag/v2.2"><img src="docs/badges/version.svg" alt="Stable release: v2.2" height="22"></a>
-  <a href="#download-and-installation"><img src="docs/badges/platform.svg" alt="Nintendo 3DS" height="22"></a>
-  <a href="#updates"><img src="docs/badges/updater.svg" alt="Updates: built in" height="22"></a>
-  <a href="docs/legal/THIRD-PARTY-LICENSES.md"><img src="docs/badges/license.svg" alt="Component-specific licenses" height="22"></a>
+  <a href="https://estebanpdn.github.io/"><img src="docs/images/website.svg" alt="Website" width="142" height="46"></a>
+  <a href="https://estebanpdn.github.io/discord"><img src="docs/images/discord-official.svg" alt="Join Discord" width="166" height="46"></a>
+  <a href="https://www.youtube.com/@EstebansForge"><img src="https://raw.githubusercontent.com/EstebanPdN/CitroGX/1954162cdf331aaa0b5793b4b95fcc43497b8c1d/docs/images/youtube.svg" alt="YouTube" width="142" height="46"></a>
+  <a href="https://www.patreon.com/c/EstebanPdN"><img src="docs/images/patreon.svg" alt="Support on Patreon" width="216" height="46"></a>
 </p>
 
-<p align="center">
-  <img width="1200" alt="The Minish Cap 3DS" src="docs/images/showcase-rounded.webp" />
-</p>
-
-<p align="center">
-  <a href="https://estebanpdn.github.io/"><img src="docs/images/website.svg" alt="Visit Esteban’s Forge" width="142" height="46"></a>
-  <a href="https://discord.com/servers/esteban-s-forge-1533248895663210506"><img src="docs/images/discord-official.svg" alt="Join our Discord community" width="166" height="46"></a>
-  <!-- <a href="https://ko-fi.com/estebanpdn"><img src="docs/images/kofi.svg" alt="Support EstebanPdN on Ko-fi" width="190" height="46"></a> -->
-  <a href="https://www.patreon.com/c/EstebanPdN"><img src="docs/images/patreon.svg" alt="Support EstebanPdN on Patreon" width="216" height="46"></a>
-</p>
+<!-- <a href="https://ko-fi.com/estebanpdn"><img src="docs/images/kofi.svg" alt="Support EstebanPdN on Ko-fi" width="190" height="46"></a> -->
 
 Nintendo 3DS dual-screen port of *The Legend of Zelda: The Minish Cap*, based on the open-source Minish Cap decompilation, Project Picori, and the dual-screen Android port.
 
@@ -85,12 +88,14 @@ The bottom-screen worker avoids redundant static redraws while keeping touch inp
 
 ## Download and installation
 
-<p>
+<p align="center">
+  <a href="https://github.com/EstebanPdN/zelda-tmc-3ds/releases/tag/v2.2"><strong>Stable v2.2</strong></a> · <a href="https://github.com/EstebanPdN/zelda-tmc-3ds/releases/latest">Latest stable release</a>
+</p>
+
+<p align="center">
   <a href="https://github.com/EstebanPdN/zelda-tmc-3ds/releases/download/v2.2/tmc-3ds-v2.2.cia"><img src="docs/images/download-cia.svg" alt="Download The Minish Cap 3DS CIA" width="210" height="46"></a>
   <a href="https://github.com/EstebanPdN/zelda-tmc-3ds/releases/download/v2.2/tmc-3ds-v2.2.3dsx"><img src="docs/images/download-3dsx.svg" alt="Download Homebrew Launcher 3DSX" width="210" height="46"></a>
 </p>
-
-**Stable: [v2.2](https://github.com/EstebanPdN/zelda-tmc-3ds/releases/tag/v2.2).**
 
 v2.2 includes the normal-save compatibility fix from v2.2-E1 and removes the
 experimental filter-dependent camera mode. Install it over the existing
@@ -266,7 +271,7 @@ No ROM, extracted Nintendo game assets, save data, or firmware is distributed wi
 
 ## Community and bug reports
 
-[Join the project Discord](https://discord.com/servers/esteban-s-forge-1533248895663210506) for updates, testing,
+[Join the project Discord](https://estebanpdn.github.io/discord) for updates, testing,
 suggestions and support. Use [GitHub issues](https://github.com/EstebanPdN/zelda-tmc-3ds/issues)
 for reproducible reports, including your version, console model and steps to
 reproduce the problem. Review diagnostic captures before sharing them.
@@ -275,7 +280,7 @@ reproduce the problem. Review diagnostic captures before sharing them.
 
 <p align="center">
   <a href="https://estebanpdn.github.io/">Esteban’s Forge</a> ·
-  <a href="https://discord.com/servers/esteban-s-forge-1533248895663210506">Discord</a> ·
+  <a href="https://estebanpdn.github.io/discord">Discord</a> ·
   <a href="#documentation">Documentation</a> ·
   <a href="docs/legal/THIRD-PARTY-LICENSES.md">License and notices</a><br>
   <sub>An independent fan project. Game names and content belong to their respective owners.</sub>
