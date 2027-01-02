@@ -74,16 +74,6 @@ No ROM or extracted Nintendo game assets are distributed with this project. You 
 * In-app updates with Stable and Pre-release channels, top-screen changelogs, and verified CIA/3DSX installation.
 * Native stereo audio, persistent settings, reliable save handling, FPS tools, and diagnostic dumps for bug reports.
 
-## Performance
-
-The port automatically selects a performance profile for the detected console.
-
-**New Nintendo 3DS** keeps the full-presentation path with 804 MHz mode, L2 cache, multi-core rendering, and C-Stick turbo.
-
-**Old Nintendo 3DS** uses an optimized renderer, lower-overhead audio path, and adaptive presentation-skip profile. When rendering cannot sustain 60 visual FPS, the engine can continue advancing near its 60 Hz target instead of slowing the entire game down. Input, touch, audio, and lifecycle handling continue to run on skipped presentation ticks.
-
-The bottom-screen worker avoids redundant static redraws while keeping touch input sampled on every engine tick.
-
 <a id="installation"></a>
 
 ## Download and installation
