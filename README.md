@@ -1,10 +1,10 @@
 <h1 align="center">The Minish Cap 3DS</h1>
 
 <p align="center">
-  <a href="https://github.com/EstebanPdN/zelda-tmc-3ds/releases"><img src="https://img.shields.io/github/v/release/EstebanPdN/zelda-tmc-3ds?include_prereleases&amp;sort=date&amp;display_name=tag&amp;label=release&amp;color=207451" alt="Newest release including prereleases" height="22"></a>
+  <a href="https://github.com/EstebanPdN/zelda-tmc-3ds/releases"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Festebanpdn.github.io%2Fdata%2Fport-downloads.json&amp;query=%24.minish.versions%5B0%5D.tag&amp;label=release&amp;color=207451&amp;cacheSeconds=3600" alt="Latest release including prereleases" height="22"></a>
   <a href="#download-and-installation"><img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Festebanpdn.github.io%2Fforge-store.html&amp;query=%28%2F%2F%2A%5B%40data-store-repo%3D%27EstebanPdN%2Fzelda-tmc-3ds%27%5D%2F%2F%2A%5B%40class%3D%27store-chip+is-console%27%5D%29%5B1%5D&amp;label=platform&amp;color=466982" alt="3DS compatibility in the Forge catalog" height="22"></a>
   <a href="https://github.com/EstebanPdN/zelda-tmc-3ds/releases"><img src="https://img.shields.io/github/downloads/EstebanPdN/zelda-tmc-3ds/total?label=downloads&amp;color=29698A" alt="Downloads of all GitHub release assets, including checksums and QR codes" height="22"></a>
-  <a href="https://github.com/EstebanPdN/zelda-tmc-3ds/actions/workflows/build-3ds.yml"><img src="https://img.shields.io/github/actions/workflow/status/EstebanPdN/zelda-tmc-3ds/build-3ds.yml?branch=main&amp;label=build" alt="Status of build" height="22"></a>
+  <a href="https://github.com/EstebanPdN/zelda-tmc-3ds/issues"><img src="https://img.shields.io/github/issues/EstebanPdN/zelda-tmc-3ds?label=issues&amp;color=7559A2" alt="Open issues" height="22"></a>
   <a href="https://github.com/EstebanPdN/zelda-tmc-3ds"><img src="https://img.shields.io/github/stars/EstebanPdN/zelda-tmc-3ds?style=flat&amp;color=a56c19&amp;label=stars" alt="GitHub stars" height="22"></a>
 </p>
 
@@ -13,18 +13,16 @@
 </p>
 
 <p align="center">
-  <strong>A small hero. A two-screen adventure.</strong><br>
-  The Minish Cap, adapted for Nintendo 3DS.
+  <strong>A native port of <em>The Legend of Zelda: The Minish Cap</em> for Old and New Nintendo 3DS.</strong>
 </p>
 
 <p align="center">
   <a href="#download-and-installation">Download</a> ·
   <a href="#features">Features</a> ·
   <a href="#controls">Controls</a> ·
-  <a href="#documentation">Documentation</a> ·
-  <a href="https://github.com/EstebanPdN/zelda-tmc-3ds/releases">Changelog</a> ·
-  <a href="docs/CONTRIBUTING.md">Contribute</a> ·
-  <a href="#community-and-bug-reports">Community</a>
+  <a href="#building">Build guide</a> ·
+  <a href="#credits">Credits</a> ·
+  <a href="#community-and-bug-reports">Bug reports</a>
 </p>
 
 <p align="center">
@@ -34,43 +32,48 @@
   <a href="https://www.patreon.com/c/EstebanPdN"><img src="docs/images/patreon.svg" alt="Support on Patreon" width="216" height="46"></a>
 </p>
 
-<!-- <a href="https://ko-fi.com/estebanpdn"><img src="docs/images/kofi.svg" alt="Support EstebanPdN on Ko-fi" width="190" height="46"></a> -->
-
-I ported *The Legend of Zelda: The Minish Cap* to Old and New Nintendo 3DS using [Project Picori](https://github.com/999sian/tmc) and the [dual-screen Android port](https://github.com/samyost1/tmc-android).
-
-This project was developed with the help of [OpenAI Codex](https://openai.com/codex/) and [Claude Code](https://claude.com/product/claude-code). Learn more about the development process [here](AI_DEVELOPMENT.md).
+<p align="center">This project was developed with the help of <a href="https://openai.com/codex/">OpenAI Codex</a> and <a href="https://claude.com/product/claude-code">Claude Code</a>.</p>
 
 <a id="feature-details"></a>
 
 ## Features
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p><img src="https://raw.githubusercontent.com/EstebanPdN/estebanpdn.github.io/8a0bf8b0bfa7a591c1e2abbf6f262931583fd488/public/assets/captures/the-minish-cap/04-minish-woods.webp" width="100%" alt="Link in Minish Woods beside the live map"></p>
-      <strong>Find your way through Hyrule</strong><br>Follow Link on the touch screen and check the dungeon map as you explore.
-    </td>
-    <td width="50%" valign="top">
-      <p><img src="https://raw.githubusercontent.com/EstebanPdN/estebanpdn.github.io/8a0bf8b0bfa7a591c1e2abbf6f262931583fd488/public/assets/captures/the-minish-cap/07-crenel-cave.webp" width="100%" alt="Link digging in Mount Crenel beside the item screen"></p>
-      <strong>Switch items by touch</strong><br>Tap the lower screen to equip items while the action stays on the upper screen.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><img src="https://raw.githubusercontent.com/EstebanPdN/estebanpdn.github.io/8a0bf8b0bfa7a591c1e2abbf6f262931583fd488/public/assets/captures/the-minish-cap/03-picori-festival.webp" width="100%" alt="The Picori Festival and the Quest tab with a Piece of Heart"></p>
-      <strong>Track your quest</strong><br>Open the Quest tab to check your progress and see the Pieces of Heart you’ve collected.
-    </td>
-    <td width="50%" valign="top">
-      <p><img src="https://raw.githubusercontent.com/EstebanPdN/estebanpdn.github.io/8a0bf8b0bfa7a591c1e2abbf6f262931583fd488/public/assets/captures/the-minish-cap/12-display-options.webp" width="100%" alt="The Screen settings beside a scene in Hyrule Town"></p>
-      <strong>Choose your view</strong><br>Pair Wide, Original or Stretch with Blur, Bilinear or Pixel Perfect. The game remembers your settings.
-    </td>
-  </tr>
-</table>
+Follow Link on the touch screen while you explore Minish Woods. The map fills in once Link receives it.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/EstebanPdN/estebanpdn.github.io/8a0bf8b0bfa7a591c1e2abbf6f262931583fd488/public/assets/captures/the-minish-cap/04-minish-woods.webp" alt="Minish Woods and the live map on the touch screen" width="720">
+</p>
+
+- Tap **Items** to equip tools or **Quest** to check your Pieces of Heart.
+- Combine Wide, Original or Stretch with Blur, Bilinear or Pixel Perfect.
+- Hold the C-Stick on New 3DS for 2× to 5× turbo.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/EstebanPdN/estebanpdn.github.io/8a0bf8b0bfa7a591c1e2abbf6f262931583fd488/public/assets/captures/the-minish-cap/07-crenel-cave.webp" alt="Digging on Mount Crenel with the inventory open" width="32%">
+  <img src="https://raw.githubusercontent.com/EstebanPdN/estebanpdn.github.io/8a0bf8b0bfa7a591c1e2abbf6f262931583fd488/public/assets/captures/the-minish-cap/03-picori-festival.webp" alt="The Picori Festival and Quest tab" width="32%">
+  <img src="https://raw.githubusercontent.com/EstebanPdN/estebanpdn.github.io/8a0bf8b0bfa7a591c1e2abbf6f262931583fd488/public/assets/captures/the-minish-cap/12-display-options.webp" alt="Display settings" width="32%">
+</p>
 
 <p align="center">
   <a href="https://estebanpdn.github.io/the-minish-cap.html#gallery">Explore the gallery</a> ·
   <a href="https://estebanpdn.github.io/the-minish-cap.html#display-guide">Compare screen settings</a>
 </p>
+
+<a id="performance"></a>
+<a id="controls"></a>
+
+<details>
+<summary>Controls</summary>
+
+| Input | Action |
+| --- | --- |
+| Circle Pad or D-Pad | Move Link and navigate menus. |
+| A / B | Use the items assigned to each button. |
+| L / R, START / SELECT | Use the original Game Boy Advance controls. |
+| Touch screen | Switch between Quest, Map and Items, equip items or open Settings. |
+| C-Stick on New 3DS | Hold in any direction for turbo. Choose 2× to 5× in Gameplay settings. |
+
+</details>
 
 <a id="installation"></a>
 <a id="releases"></a>
@@ -102,7 +105,7 @@ This project was developed with the help of [OpenAI Codex](https://openai.com/co
 | [Europe](docs/roms/tmc_eu.sha1) | `cff199b36ff173fb6faf152653d1bccf87c26fb7` |
 | [USA](docs/roms/tmc.sha1) | `b4bd50e4131b027c334547b4524e2dbbd4227130` |
 
-The lower screen stays black during the opening Picori legend. The overworld map shows a stone frame until Link receives the map.
+The lower screen stays black during the opening Picori legend.
 
 <a id="audio"></a>
 
@@ -114,32 +117,11 @@ If there’s no sound, open Luma3DS’s Rosalina menu, choose **Miscellaneous op
 
 **Updating an existing installation?** Keep your `.sav` and companion files. Save first, then open **Settings → Update**, choose **Stable** or **Pre-release** and tap the version to read its changelog. **Download Update** installs over Wi-Fi and closes the app when it finishes.
 
-<a id="performance"></a>
+## Powered by CitroGX
 
-## Controls
+The development build uses [CitroGX](https://github.com/EstebanPdN/CitroGX) to draw Game Boy Advance tiles and sprites on the 3DS GPU. The v2.2 packages above use the original renderer. [Rendering notes](https://github.com/EstebanPdN/CitroGX/pull/4)
 
-| Input | Action |
-| --- | --- |
-| Circle Pad or D-Pad | Move Link and navigate menus. |
-| A / B | Use the items assigned to each button. |
-| L / R, START / SELECT | Use the original Game Boy Advance controls. |
-| Touch screen | Switch between Quest, Map and Items, equip items or open Settings. |
-| C-Stick on New 3DS | Hold in any direction for turbo. Choose 2× to 5× in Gameplay settings. |
-
-## Documentation
-
-| Guide | What you’ll find |
-| --- | --- |
-| [Esteban’s Forge](https://estebanpdn.github.io/the-minish-cap.html#faq) | Installation, display settings and save transfers. |
-| [3DS guide](platform/3ds/README.md#display) | Screen modes, sound and controls. |
-| [Documentation index](docs/README.md) | Regional changes, engine notes and reference material. |
-| [Repository map](docs/REPOSITORY.md) · [Architecture](docs/ARCHITECTURE.md) | Game code and 3DS platform files. |
-| [Development](docs/DEVELOPMENT.md) · [Tests](tools/tests/README.md) | Build instructions and regression checks. |
-
-<a id="building"></a>
-
-<details>
-<summary>Build the CIA and 3DSX from source</summary>
+## Building
 
 Install devkitPro with devkitARM, libctru, Citro2D, Citro3D and CMake. CIA packaging also requires `makerom` and `bannertool`.
 
@@ -150,36 +132,26 @@ chmod +x platform/3ds/build.sh
 
 The packages go into `build-3ds/game/`. Neither includes a ROM.
 
-</details>
-
-<a id="diagnostics"></a>
-
-## Community and bug reports
-
-[Join the Discord](https://estebanpdn.github.io/discord) for help and testing. [Report a bug](https://github.com/EstebanPdN/zelda-tmc-3ds/issues/new?template=bug_report.yml) with your console model, port version, ROM region and the steps to reproduce it. You can also [check existing issues](https://github.com/EstebanPdN/zelda-tmc-3ds/issues).
-
-Press **L + R + A** while the problem is visible to save a report in `sdmc:/3ds/The Minish Cap 3DS/dumps/`. Review captures before sharing. Keep memory dumps, game files and saves private.
+<a id="documentation"></a>
 
 <details>
-<summary>Replay a diagnostic checkpoint</summary>
+<summary>Documentation and guides</summary>
 
-Open **Settings → Developer → Load State** and confirm to load the newest numbered dump. The game checks the ROM region and rejects damaged checkpoints. Gameplay dumps contain `load-state.bin`. Older dumps with only `save-state.bin` resume at the saved checkpoint.
+| Guide | What you’ll find |
+| --- | --- |
+| [Esteban’s Forge](https://estebanpdn.github.io/the-minish-cap.html#faq) | Installation, display settings and save transfers. |
+| [3DS guide](platform/3ds/README.md#display) | Screen modes, sound and controls. |
+| [Documentation index](docs/README.md) | Regional changes, engine notes and reference material. |
+| [Repository map](docs/REPOSITORY.md) · [Architecture](docs/ARCHITECTURE.md) | Game code and 3DS platform files. |
+| [Development](docs/DEVELOPMENT.md) · [Tests](tools/tests/README.md) | Build instructions and regression checks. |
 
 </details>
 
-## Credits
+[Contributing](docs/CONTRIBUTING.md) · [Build checks](https://github.com/EstebanPdN/zelda-tmc-3ds/actions/workflows/build-3ds.yml) · [How I developed this project](AI_DEVELOPMENT.md)
 
-* [samyost1/tmc-android](https://github.com/samyost1/tmc-android) — dual-screen Android source base used for this port
-* [Project Picori](https://github.com/999sian/tmc) — native Minish Cap engine and port infrastructure
-* [Raekwon1603/tmc-android](https://github.com/Raekwon1603/tmc-android) — Android packaging and platform work behind the dual-screen fork
-* [zeldaret/tmc](https://github.com/zeldaret/tmc) — original decompilation
-* Esteban PDN — Nintendo 3DS port and release maintenance
+<a id="license-and-legal-notice"></a>
 
-## Use of AI
-
-Everyone has explicit permission to let AI tools and agents access, clone and index this repository. You may provide EstebanPdN’s original code and documentation in this repository to any AI system for context, training or fine-tuning. You may also use AI to adapt and reuse those contributions in new projects, including commercial ones, without asking for further permission. Follow the licenses that apply to the code you use and keep all required notices. This permission excludes game data, game images and other third-party materials.
-
-## License and legal notice
+## License
 
 Original port contributions are distributed under **GNU GPL v3.0 or later**.
 See [LICENSE](LICENSE) for the full terms and [COPYRIGHT.md](docs/legal/COPYRIGHT.md) for scope and attribution.
@@ -197,3 +169,27 @@ Nintendo owns *The Legend of Zelda*, *The Minish Cap*, and all associated game c
 This is an unofficial fan-made project and is not affiliated with or endorsed by Nintendo.
 
 No ROM, extracted Nintendo game assets, save data, or firmware is distributed with this project.
+
+## Credits
+
+* [samyost1/tmc-android](https://github.com/samyost1/tmc-android) — dual-screen Android source base used for this port
+* [Project Picori](https://github.com/999sian/tmc) — native Minish Cap engine and port infrastructure
+* [Raekwon1603/tmc-android](https://github.com/Raekwon1603/tmc-android) — Android packaging and platform work behind the dual-screen fork
+* [zeldaret/tmc](https://github.com/zeldaret/tmc) — original decompilation
+* Esteban PDN — Nintendo 3DS port and release maintenance
+
+<a id="bug-reports"></a>
+<a id="diagnostics"></a>
+
+## Community and bug reports
+
+[Join the Discord](https://estebanpdn.github.io/discord) for help and testing. [Report a bug](https://github.com/EstebanPdN/zelda-tmc-3ds/issues/new?template=bug_report.yml) with your console model, port version, ROM region and the steps to reproduce it. You can also [check existing issues](https://github.com/EstebanPdN/zelda-tmc-3ds/issues).
+
+Press **L + R + A** while the problem is visible to save a report in `sdmc:/3ds/The Minish Cap 3DS/dumps/`. Review captures before sharing. Keep memory dumps, game files and saves private.
+
+<details>
+<summary>Replay a diagnostic checkpoint</summary>
+
+Open **Settings → Developer → Load State** and confirm to load the newest numbered dump. The game checks the ROM region and rejects damaged checkpoints. Gameplay dumps contain `load-state.bin`. Older dumps with only `save-state.bin` resume at the saved checkpoint.
+
+</details>
